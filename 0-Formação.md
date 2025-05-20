@@ -1,9 +1,8 @@
 **Formação**
 
-[CCIE Enterprise Infrastructure - OSPF](https://www.udemy.com/course/xtremeospf/) <br>
-[CCNP TSHOOT (300-135)](https://www.dltec.com.br/curso/cisco/ccnp-tshoot) <br>
+[Protocolo OSPF para Iniciantes](https://www.udemy.com/course/8-passos-essenciais-para-configurar-o-protocolo-ospf-cisco/?srsltid=AfmBOootpTfwP9chW457RF1aCNW3_5oJU8XClMzpy2_NPTFykXgFcqrZ&couponCode=CP130525BRGB) <br>
+[Cisco CCNP - OSPF Areas Especiais](https://www.udemy.com/course/cisco-ccnp-ospf-areas-especiais/?srsltid=AfmBOooF0qTE-fato0MyMcV4CrIXLcEduEHhCUfO5_W_X4y1Uihc1PeZ&couponCode=CP130525BRGB) <br>
 
-[Redes Wi-fi](https://github.com/Wanderson304/GSTI-Redes/wiki/1.0-Forma%C3%A7%C3%A3o) <br>
 
 
 
