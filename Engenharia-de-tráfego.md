@@ -1,5 +1,7 @@
 **Engenharia de tráfego**
 
+Associado a [Monitoramento de tráfego](https://github.com/Wanderson304/GSTI-Redes/wiki/4.0-Monitoramento-de-tr%C3%A1frego) <br>
+
 **Formação**
 
 [[BPF] Demonstração de Túneis de Engenharia de Tráfego com MPLS TE](https://www.youtube.com/watch?v=W4tmhK4tJEQ) <br>
